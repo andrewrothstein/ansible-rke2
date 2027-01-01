@@ -11,7 +11,8 @@ ripchecksum()
     local dotexe=${4:-}
     local checksums="$(lchecksums $ver $arch)"
     local platform="${os}-${arch}"
-    local f="rke2.${platform}${dotexe}"
+    local f="rke2.${platform}"
+    if [ "$os" = windows ]; then f="rke2-${platform}${dotexe}"; fi
 
     # https://github.com/rancher/rke2/releases/download/v1.23.16%2Brke2r1/rke2-windows-amd64.exe
     # https://github.com/rancher/rke2/releases/download/v1.23.16%2Brke2r1/rke2.linux-s390x
@@ -55,4 +56,4 @@ dl_ver () {
     ripchecksum $ver windows amd64 .exe
 }
 
-dl_ver ${1:-v1.34.2+rke2r1}
+dl_ver ${1:-v1.37.4+rke2r1}

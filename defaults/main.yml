@@ -1,8 +1,10 @@
 ---
 # defaults file for rke
-rke2_ver: v1.34.2+rke2r1
+rke2_ver: v1.37.4+rke2r1
 rke2_mirror: https://github.com/rancher/rke2/releases/download
 rke2_arch_map:
+  aarch64: arm64
+  arm64: arm64
   s390x: s390x
   x86_64: amd64
 rke2_install_dir: /usr/local/bin
@@ -91,3 +93,31 @@ rke2_checksums:
     linux-arm64: sha256:38bba88b6eff993f0c2568a0e95b1184dba8623b9a48b99bc5f868e76270581e
     # https://github.com/rancher/rke2/releases/download/v1.34.2%2Brke2r1/rke2.windows-amd64.exe
     windows-amd64: sha256:4c788aca0f05e40351e2576e4249439c980df9ce8d8d61ba0240bafa2843a453
+  'v1.34.13+rke2r1':
+    # https://github.com/rancher/rke2/releases/download/v1.34.13%2Brke2r1/rke2.linux-amd64
+    linux-amd64: sha256:f137d605ccf1d3acf7619212a6c8aca4cd6f501c323b46a2f37d94c9aa969f9e
+    # https://github.com/rancher/rke2/releases/download/v1.34.13%2Brke2r1/rke2.linux-arm64
+    linux-arm64: sha256:beb823ce4f268bad080906e7964458a85ad8b5d61dcb8e2ceab15563946e9640
+    # https://github.com/rancher/rke2/releases/download/v1.34.13%2Brke2r1/rke2-windows-amd64.exe
+    windows-amd64: sha256:4ab32134f3b768546371fef6cc3c8e8317be6302444fe116d61836278fe75f4a
+  'v1.35.12+rke2r1':
+    # https://github.com/rancher/rke2/releases/download/v1.35.12%2Brke2r1/rke2.linux-amd64
+    linux-amd64: sha256:732c484ae0ec9371c8d18a995515c05d40ecbc3656445768bb7cd478d19d212b
+    # https://github.com/rancher/rke2/releases/download/v1.35.12%2Brke2r1/rke2.linux-arm64
+    linux-arm64: sha256:12d37a110d6598d9994f8a70da98f20efdedca0ee56bb03239cc7f13b504f047
+    # https://github.com/rancher/rke2/releases/download/v1.35.12%2Brke2r1/rke2-windows-amd64.exe
+    windows-amd64: sha256:434db5067daea9a52f431d9ad1be02310b368a7056263115da6556ff4cb940d8
+  'v1.36.8+rke2r1':
+    # https://github.com/rancher/rke2/releases/download/v1.36.8%2Brke2r1/rke2.linux-amd64
+    linux-amd64: sha256:fb8b4c2f44af74b0017595b974d89a5fa4764be13bc84cf6a037e38b82dceb24
+    # https://github.com/rancher/rke2/releases/download/v1.36.8%2Brke2r1/rke2.linux-arm64
+    linux-arm64: sha256:3d49291b3db4585f6c1f7f7da269d3effa0e613d682eda5a71bcde3cf6298ac1
+    # https://github.com/rancher/rke2/releases/download/v1.36.8%2Brke2r1/rke2-windows-amd64.exe
+    windows-amd64: sha256:626aa861cc036f1e56ad26fb1dd9a4113bd27787159ea1dd5e5c87989e2e5541
+  'v1.37.4+rke2r1':
+    # https://github.com/rancher/rke2/releases/download/v1.37.4%2Brke2r1/rke2.linux-amd64
+    linux-amd64: sha256:34707baab009aacc6bb5c417fc4f96e86947b353477fb4606cc3847aa0c9fbe4
+    # https://github.com/rancher/rke2/releases/download/v1.37.4%2Brke2r1/rke2.linux-arm64
+    linux-arm64: sha256:8d82758cf3bb2bd32986d2c6f18380c06d93bc29c56cc2a889ec1ac06c395102
+    # https://github.com/rancher/rke2/releases/download/v1.37.4%2Brke2r1/rke2-windows-amd64.exe
+    windows-amd64: sha256:2ae091ebcbbea4b2082457460958e33ed59ba4689c68f0f45da6b4626064cfbf
